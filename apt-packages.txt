@@ -1,0 +1,5 @@
+ffmpeg
+git
+curl
+wget
+python3-pip
